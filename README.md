@@ -31,11 +31,31 @@ Testado e compatível com as principais soluções de checkout do mercado:
 
 ## 📥 Instalação
 
-1. Baixe o código deste repositório em formato `.zip`.
-2. No painel administrativo do WordPress, vá em **Plugins > Adicionar Novo > Enviar Plugin**.
-3. Escolha o arquivo baixado e clique em **Instalar Agora**.
-4. Clique em **Ativar Plugin**.
-5. Pronto! O recurso de autocompletar endereço já estará ativo nas telas de checkout.
+**[Baixar o plugin (zip da última versão)](https://github.com/fredpiuma/completa-endereco-for-woocommerce/releases/latest/download/completa-endereco-for-woocommerce.zip)**
+
+Esse zip tem só os arquivos do plugin. Não use o "Source code (zip)" do GitHub para instalar: ele traz arquivos de desenvolvimento e a pasta fica com o nome errado.
+
+### Pelo painel do WordPress
+
+1. Baixe o zip pelo link acima.
+2. Em **Plugins → Adicionar novo → Enviar plugin**, escolha o arquivo e clique em **Instalar agora**.
+3. Ative o **Completa Endereço**.
+
+Para atualizar, envie o zip da versão nova da mesma forma e confirme a substituição da versão instalada.
+
+### Pelo WP-CLI
+
+```bash
+wp plugin install https://github.com/fredpiuma/completa-endereco-for-woocommerce/releases/latest/download/completa-endereco-for-woocommerce.zip --force --activate
+```
+
+O mesmo comando instala e atualiza: o `--force` substitui a versão instalada pela última, já que o plugin não tem atualização automática pelo painel.
+
+Requer WordPress 5.0+, PHP 7.0+ e WooCommerce.
+
+### Lançar uma versão
+
+Veja a seção "Versões e releases" do [AGENTS.md](AGENTS.md). O histórico está no [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
